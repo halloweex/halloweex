@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Vladyslav
+### Hi there 👋, I'm Vladislav
 
 I am Analytics Engineer Based in South Korea, Seoul
 👋 Welcome to my GitHub bio.
